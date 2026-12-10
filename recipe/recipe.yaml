@@ -1,5 +1,5 @@
 context:
-  version: "3.2.1"
+  version: "3.2.2"
 
 package:
   name: zxing-cpp
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/zxing-cpp/zxing-cpp/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c34828c2d6aa31bf1b5519147c7963049ca5621fca8173f1c979c4740bd4d885
+  sha256: 0eedf11b78ec465538c5b168b27fcfcdf702cf6b554e054c8127ceeb7f97f503
 
 build:
   number: 0
